@@ -1,11 +1,11 @@
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs?username=kuroleesov&show_icons=true&locale=en&layout=compact"
+    src="./profile-summary-card-output/github_dark/1-repos-per-language.svg"
     alt="Top Languages"
     height="195"
   />
   <img
-    src="https://github-readme-stats.vercel.app/api?username=kuroleesov&show_icons=true&locale=en"
+    src="./profile-summary-card-output/github_dark/3-stats.svg"
     alt="GitHub Stats"
     height="195"
   />
