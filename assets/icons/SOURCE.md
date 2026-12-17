@@ -1,0 +1,1 @@
+[Skill Icons](https://github.com/LelouchFR/skill-icons/tree/e40d5eb4b7496c7abaa0021b0d951a3219644372/assets) by Baptiste Zahnow and contributors. The SVG files are unmodified copies from that revision. See the [MIT license](LICENSE).
