@@ -6,7 +6,7 @@
 
 <p align="center"><strong>Software &amp; Infrastructure Engineer // ILOVEOPENSOURCE!!!!</strong></p>
 
-<p align="center">Vibesloping is my purpose</p>
+<p align="center">i love to vibeslop</p>
 
 ## Projects
 
@@ -44,7 +44,7 @@
 **Development & Automation** · Git, Nix flakes, CMake\
 **Testing & CI/CD** · Go race detector, Zig tests, Flutter tests, GitHub Actions
 
-I love to vibeslop
+Actually mostly just fixing other people's repos
 
 ## Contacts
 
