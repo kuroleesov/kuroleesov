@@ -4,9 +4,7 @@
 
 <h1 align="center">kuroleesov</h1>
 
-<p align="center"><strong>Software &amp; Infrastructure Engineer // ILOVEOPENSOURCE!!!!</strong></p>
-
-<p align="center">i love to vibeslop</p>
+<p align="center"><strong>Software &amp; Infrastructure Engineer // vibesloping <3 // ILOVEOPENSOURCE!!!!</strong></p>
 
 ## Projects
 
