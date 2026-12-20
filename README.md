@@ -16,6 +16,8 @@
 
 [**Win Super Key**](https://github.com/vyto4ka/win-super-key) - fixed a lot of things (also not mine).
 
+[**Repultion**](https://github.com/Gazyava-Technologies-LTD/Repultion) - not mine idea, but contributing heavily to this custom antigravity app
+
 ## What I know(kinda)
 
 <p>
